@@ -17,6 +17,25 @@ Author: Axs
 Icon: https://axs66.github.io/pro/icon/screenrecording.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/screenrecording/js.json
 
+Package: org.coolstar.sileo
+Architecture: iphoneos-arm64e
+Version: 5.2.0-28
+Section: 包管理与安装
+Maintainer: Amy While <me@anamy.gay>
+Depends: firmware (>= 15.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
+Conflicts: com.dao.sileo
+Replaces: com.dao.sileo
+Filename: debs/Sileo_RootHide_5.2.0-28.deb
+Size: 2821316
+MD5sum: b853c01a380145cc108e14ca8f23b5c0
+SHA1: ec8d768ab0a32097291cf3fc647b5c89ba267ad3
+SHA256: 181fccd3b2c3c2c86d8cc6dcf3bb6d2184fe7da7b38eb753b676bd10e162a02e
+SHA512: 1d8e6a61f51e01eae264d6b68385b7587bd41285834a5d4a3e49db80decdaeb0daf22e7e24bafed86f54c36591f7b0a833fdac67257e8285d9a48e1ef3eb9fd1
+Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示、屏蔽更新、隐根自动转换、并在插件列表左侧增加软件包架构指示器(arm64e → 绿色、arm64 → 蓝色、arm → 橙色、all → 灰色)用于区分不同架构的软件包。
+Name: Sileo(RootHide)
+Author: Amy While
+X-Local-Modification: architecture indicator only; upstream native RootHide build
+
 Package: com.Axs.squidforce
 Architecture: iphoneos-arm64
 Version: 1.0.1-1

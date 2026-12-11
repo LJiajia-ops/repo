@@ -8,8 +8,8 @@ Components: main
 Description: LJiajia-ops 的越狱软件源
 Support: https://LJiajia-ops.github.io/repo/
 MD5Sum:
- b02ccfc86b93635243fb6b555c1774e0  12587 Packages
- 0471b19484f76e2a4068fd9c4c68b976  5320 Packages.gz
+ ad85c7e89f762809f644e1c3a9db38e1  13740 Packages
+ e7419c111555356b3ae738cfac245609  5957 Packages.gz
 SHA256:
- 78fa73170a196e2fd60990a5d51f3bdd07ec48acf8a8592454d811092eb59453  12587 Packages
- 376a3903a7d29abae7b35869f74627f1f1d79ba8e114ab83960d7b44ffcf346d  5320 Packages.gz
+ 2f201671b60f771c4e947dc37bce8d6a76e0c7f012021d9231801c3b70946af5  13740 Packages
+ 890a39f6cbfe079dae1a2864731acf0b0e07717bab45980604aef693e07c5076  5957 Packages.gz
